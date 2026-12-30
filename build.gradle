@@ -1,0 +1,10 @@
+plugins { id 'com.android.application' version '8.13.0' }
+android {
+ namespace 'app.folio'
+ compileSdk 36
+ defaultConfig { minSdk 26; targetSdk 36; versionCode 1; versionName '1.0' }
+}
+dependencies {
+ implementation 'com.alphacephei:vosk-android:0.3.75@aar'
+ implementation 'net.java.dev.jna:jna:5.19.1@aar'
+}
