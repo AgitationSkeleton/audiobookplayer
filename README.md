@@ -89,6 +89,6 @@ Speech recognition uses [Vosk](https://alphacephei.com/vosk/) and [JNA](https://
 
 Main branch pushes, pull requests and manual Actions runs build and lint the app. The debug APK is available as a workflow artifact for seven days. Install the signed APK from Releases for normal use.
 
-To publish an update, increment both versionCode and versionName in build.gradle, merge to main and push a matching version tag such as v1.0.2. The workflow checks the APK version, signs on a separate runner, verifies the signing certificate and publishes the APK with its SHA-256 checksum.
+To publish an update, increment both versionCode and versionName in build.gradle, merge to main and push a matching version tag such as v1.0.3. The workflow checks the APK version, signs on a separate runner, verifies the signing certificate and publishes the APK with its SHA-256 checksum.
 
 The apk-release environment is restricted to version tags. Its FOLIO_KEYSTORE and FOLIO_PASSWORD secrets hold the base64 PKCS12 keystore and its password. Keep a secure backup outside Git.
