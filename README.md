@@ -2,6 +2,62 @@
 
 An Android 8+ audiobook player with a glass finish, a folder-based shelf and local English captions.
 
+## Screenshots
+
+Explore the Library, Player and Settings in all five glass finishes. Evergreen in dark mode is the default. Select a screenshot to see it at full size.
+
+These previews use Folio's Android views rendered with Robolectric on Android 14, with sample books and playback progress.
+
+<details open>
+<summary><strong>Evergreen</strong> / Dark and light</summary>
+
+| Library | Player | Settings |
+| --- | --- | --- |
+| [![Library in Evergreen dark mode](docs/screenshots/evergreen-dark-library.png)](docs/screenshots/evergreen-dark-library.png) | [![Player in Evergreen dark mode](docs/screenshots/evergreen-dark-player.png)](docs/screenshots/evergreen-dark-player.png) | [![Settings in Evergreen dark mode](docs/screenshots/evergreen-dark-settings.png)](docs/screenshots/evergreen-dark-settings.png) |
+| [![Library in Evergreen light mode](docs/screenshots/evergreen-light-library.png)](docs/screenshots/evergreen-light-library.png) | [![Player in Evergreen light mode](docs/screenshots/evergreen-light-player.png)](docs/screenshots/evergreen-light-player.png) | [![Settings in Evergreen light mode](docs/screenshots/evergreen-light-settings.png)](docs/screenshots/evergreen-light-settings.png) |
+
+</details>
+
+<details>
+<summary><strong>Aero blue</strong> / Dark and light</summary>
+
+| Library | Player | Settings |
+| --- | --- | --- |
+| [![Library in Aero blue dark mode](docs/screenshots/aero-blue-dark-library.png)](docs/screenshots/aero-blue-dark-library.png) | [![Player in Aero blue dark mode](docs/screenshots/aero-blue-dark-player.png)](docs/screenshots/aero-blue-dark-player.png) | [![Settings in Aero blue dark mode](docs/screenshots/aero-blue-dark-settings.png)](docs/screenshots/aero-blue-dark-settings.png) |
+| [![Library in Aero blue light mode](docs/screenshots/aero-blue-light-library.png)](docs/screenshots/aero-blue-light-library.png) | [![Player in Aero blue light mode](docs/screenshots/aero-blue-light-player.png)](docs/screenshots/aero-blue-light-player.png) | [![Settings in Aero blue light mode](docs/screenshots/aero-blue-light-settings.png)](docs/screenshots/aero-blue-light-settings.png) |
+
+</details>
+
+<details>
+<summary><strong>Amethyst</strong> / Dark and light</summary>
+
+| Library | Player | Settings |
+| --- | --- | --- |
+| [![Library in Amethyst dark mode](docs/screenshots/amethyst-dark-library.png)](docs/screenshots/amethyst-dark-library.png) | [![Player in Amethyst dark mode](docs/screenshots/amethyst-dark-player.png)](docs/screenshots/amethyst-dark-player.png) | [![Settings in Amethyst dark mode](docs/screenshots/amethyst-dark-settings.png)](docs/screenshots/amethyst-dark-settings.png) |
+| [![Library in Amethyst light mode](docs/screenshots/amethyst-light-library.png)](docs/screenshots/amethyst-light-library.png) | [![Player in Amethyst light mode](docs/screenshots/amethyst-light-player.png)](docs/screenshots/amethyst-light-player.png) | [![Settings in Amethyst light mode](docs/screenshots/amethyst-light-settings.png)](docs/screenshots/amethyst-light-settings.png) |
+
+</details>
+
+<details>
+<summary><strong>Amber</strong> / Dark and light</summary>
+
+| Library | Player | Settings |
+| --- | --- | --- |
+| [![Library in Amber dark mode](docs/screenshots/amber-dark-library.png)](docs/screenshots/amber-dark-library.png) | [![Player in Amber dark mode](docs/screenshots/amber-dark-player.png)](docs/screenshots/amber-dark-player.png) | [![Settings in Amber dark mode](docs/screenshots/amber-dark-settings.png)](docs/screenshots/amber-dark-settings.png) |
+| [![Library in Amber light mode](docs/screenshots/amber-light-library.png)](docs/screenshots/amber-light-library.png) | [![Player in Amber light mode](docs/screenshots/amber-light-player.png)](docs/screenshots/amber-light-player.png) | [![Settings in Amber light mode](docs/screenshots/amber-light-settings.png)](docs/screenshots/amber-light-settings.png) |
+
+</details>
+
+<details>
+<summary><strong>Graphite</strong> / Dark and light</summary>
+
+| Library | Player | Settings |
+| --- | --- | --- |
+| [![Library in Graphite dark mode](docs/screenshots/graphite-dark-library.png)](docs/screenshots/graphite-dark-library.png) | [![Player in Graphite dark mode](docs/screenshots/graphite-dark-player.png)](docs/screenshots/graphite-dark-player.png) | [![Settings in Graphite dark mode](docs/screenshots/graphite-dark-settings.png)](docs/screenshots/graphite-dark-settings.png) |
+| [![Library in Graphite light mode](docs/screenshots/graphite-light-library.png)](docs/screenshots/graphite-light-library.png) | [![Player in Graphite light mode](docs/screenshots/graphite-light-player.png)](docs/screenshots/graphite-light-player.png) | [![Settings in Graphite light mode](docs/screenshots/graphite-light-settings.png)](docs/screenshots/graphite-light-settings.png) |
+
+</details>
+
 ## Listening
 
 1. Copy your books to the phone. Put one book per folder and one chapter per audio file. Select the parent folder in Library. Tap Refresh after adding files.
