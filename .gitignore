@@ -5,3 +5,6 @@ local.properties
 *.keystore
 .idea/
 *.apk
+*.p12
+*.dpapi
+*.idsig
